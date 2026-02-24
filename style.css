@@ -1,0 +1,91 @@
+.title {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 50px;
+    font-family:monospace;
+}
+.body {
+    margin-left: 25px;
+    margin: 18px;
+}
+h1 {
+    margin-left: 35px;
+    font-size: 30px;
+    font-family:monospace;
+}
+img {
+  float: right;       
+  margin-right: 200px; 
+  margin-left: 200px;
+  margin-bottom: 10px;
+  width: 300px;
+  height: auto;
+}
+.trash {
+  float: right;       
+  margin-right: 200px; 
+  margin-left: 300px;
+  margin-bottom: 40px;
+  width: 300px;
+  height: auto;
+}
+.recycle {
+  float: right;       
+  margin-right: 200px; 
+  margin-left: 250px;
+  margin-bottom: 90px;
+  margin-top: 50px;
+  width: 300px;
+  height: auto;
+}
+.link {
+  font-size: 20px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+h3 {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.landing {
+  margin: 0px;
+  padding: 0px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(https://i.pinimg.com/originals/ab/f9/25/abf925974d13e9afb42500741c572db8.jpg);
+  height: 80vh;
+}
+.landing {
+  margin: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.int {
+  margin-top: 40px;
+}
+.abt {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 50px;
+    font-family:monospace;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+.cred {
+  font-size: 10px;
+  margin-left: 330px;
+}
+.comic {
+  margin: 0px;
+  float: none;
+  width: 1000px;
+  margin-left: 30vh;
+}
+.web {
+  margin-bottom: 8px;
+  margin-right: 16px;
+}

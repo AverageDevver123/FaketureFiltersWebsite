@@ -1,8 +1,19 @@
 .title {
-    text-align: center;
+    position: fixed;
+
+    top: 40%;
+    left: 50%;
+    white-space: nowrap;
+
+    transform: translate(-50%, -50%);
+
     font-size: 50px;
-    margin-top: 50px;
-    font-family:monospace;
+    font-family: monospace;
+    color: white;
+
+    margin: 0;
+    z-index: 10;
+    text-align: center;
 }
 .body {
     margin-left: 25px;
@@ -52,8 +63,18 @@ h3 {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background-image: url(https://i.pinimg.com/originals/ab/f9/25/abf925974d13e9afb42500741c572db8.jpg);
   height: 80vh;
+}
+.landing-content {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 10px;
 }
 .landing {
   margin: 0px;
